@@ -1,0 +1,121 @@
+{
+  "sectionLabel": "03 · Projects",
+  "sectionTitle": "Selected work",
+  "featuredLabel": "Featured project",
+  "projects": [
+    {
+      "name": "ddr-controller-verification",
+      "label": "SystemVerilog · DDR3",
+      "description": "A DDR3-style memory controller — 8 banks, a bank-parallel scheduler and auto-refresh — paired with assertion-based timing checking. Zero violations across 12 JEDEC timing parameters, each reported with its measured margin rather than a bare pass.",
+      "stack": [
+        "SystemVerilog",
+        "SVA",
+        "DDR3",
+        "JEDEC"
+      ],
+      "featured": true,
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Saikoushik1423/ddr-controller-verification"
+        }
+      ],
+      "image": "assets/img/ddr-controller-verification.webp"
+    },
+    {
+      "name": "axi4-uvm-interconnect",
+      "label": "UVM · AXI4-Lite",
+      "description": "A parameterised AXI4-Lite crossbar in 2×3 and 3×4 configurations with a layered UVM environment: 10/10 tests passing, 100% functional coverage, 2040 scoreboard checks, and a deliberately injected decode bug the scoreboard catches.",
+      "stack": [
+        "SystemVerilog",
+        "UVM",
+        "AXI4-Lite",
+        "Coverage"
+      ],
+      "featured": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Saikoushik1423/axi4-uvm-interconnect"
+        }
+      ],
+      "image": "assets/img/axi4-uvm-interconnect.webp"
+    },
+    {
+      "name": "cmos-inverter-sky130-flow",
+      "label": "Custom design · sky130",
+      "description": "Schematic-to-layout flow for a CMOS inverter on the SkyWater 130nm PDK: ngspice simulation across 5 process corners, DRC clean at 0 violations, and LVS reporting \"Netlists match\" using the PDK's own KLayout decks.",
+      "stack": [
+        "ngspice",
+        "Magic VLSI",
+        "KLayout",
+        "sky130"
+      ],
+      "featured": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Saikoushik1423/cmos-inverter-sky130-flow"
+        }
+      ],
+      "image": "assets/img/cmos-inverter-sky130-flow.webp"
+    },
+    {
+      "name": "sram-mbist-controller",
+      "label": "MBIST · Memory test",
+      "description": "A 32×8 SRAM with an MBIST controller running MATS+ and March C- against six runtime-injected fault models — including a coupling fault that MATS+ misses and March C- catches, which is the whole reason to carry both algorithms.",
+      "stack": [
+        "SystemVerilog",
+        "MBIST",
+        "SRAM",
+        "Fault models"
+      ],
+      "featured": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Saikoushik1423/sram-mbist-controller"
+        }
+      ],
+      "image": "assets/img/sram-mbist-controller.webp"
+    },
+    {
+      "name": "formal-verification-sva",
+      "label": "Formal · SymbiYosys",
+      "description": "Formal proofs of an arbiter, a FIFO and an AXI4-Lite slave with SymbiYosys: 25 assertions proved unbounded and 13/13 cover properties reached — plus a broken arbiter that passes every safety property, showing why liveness and cover matter.",
+      "stack": [
+        "SystemVerilog",
+        "SVA",
+        "SymbiYosys",
+        "Formal"
+      ],
+      "featured": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Saikoushik1423/formal-verification-sva"
+        }
+      ],
+      "image": "assets/img/formal-verification-sva.webp"
+    },
+    {
+      "name": "async-fifo-cdc",
+      "label": "CDC · Clock domains",
+      "description": "A gray-pointer asynchronous FIFO with two-flop synchronisers, verified against genuinely unrelated clocks and a behavioural metastability model — the same model the binary-pointer version fails, which is the point of the comparison.",
+      "stack": [
+        "Verilog",
+        "CDC",
+        "FIFO",
+        "Synchronisers"
+      ],
+      "featured": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Saikoushik1423/async-fifo-cdc"
+        }
+      ],
+      "image": "assets/img/async-fifo-cdc.webp"
+    }
+  ]
+}

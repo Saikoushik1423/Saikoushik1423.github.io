@@ -1,0 +1,111 @@
+{
+  "sectionLabel": "04 · Skills",
+  "sectionTitle": "Toolkit",
+  "tileLabel": "Toolkit",
+  "topSkills": [
+    "SystemVerilog",
+    "Verilog",
+    "UVM",
+    "SVA",
+    "Synopsys VCS",
+    "Verdi",
+    "AXI4",
+    "DDR5"
+  ],
+  "moreCount": 50,
+  "groups": [
+    {
+      "name": "Languages & RTL",
+      "skills": [
+        "Verilog",
+        "SystemVerilog",
+        "RTL coding",
+        "Synthesis",
+        "Timing analysis",
+        "Digital design"
+      ]
+    },
+    {
+      "name": "Verification",
+      "skills": [
+        "UVM",
+        "SVA",
+        "Testbench development",
+        "Functional coverage",
+        "Constrained random",
+        "Scoreboarding",
+        "Regression management",
+        "Formal verification",
+        "Register abstraction layer",
+        "Debug"
+      ]
+    },
+    {
+      "name": "Protocols & Memory",
+      "skills": [
+        "DDR5",
+        "DDR3",
+        "JEDEC",
+        "AMBA AXI4",
+        "AXI4-Lite",
+        "AHB",
+        "APB",
+        "SPI"
+      ]
+    },
+    {
+      "name": "EDA Tools",
+      "skills": [
+        "Synopsys VCS",
+        "Verdi",
+        "Cadence",
+        "ModelSim",
+        "Xilinx FPGA",
+        "Xschem",
+        "ngspice",
+        "Magic VLSI",
+        "KLayout",
+        "Yosys",
+        "nextpnr",
+        "SymbiYosys"
+      ]
+    },
+    {
+      "name": "Physical Design",
+      "skills": [
+        "Schematic capture",
+        "Layout",
+        "DRC",
+        "LVS",
+        "Parasitic extraction",
+        "Post-layout simulation",
+        "GDSII",
+        "Standard-cell characterisation",
+        "Liberty (.lib)"
+      ]
+    },
+    {
+      "name": "Circuit & Silicon",
+      "skills": [
+        "CMOS design",
+        "Transistor sizing",
+        "Voltage Transfer Characteristics",
+        "Noise margins",
+        "Propagation delay",
+        "PVT corners",
+        "FPGA prototyping",
+        "Clock domain crossing",
+        "MBIST"
+      ]
+    },
+    {
+      "name": "Platforms",
+      "skills": [
+        "Linux",
+        "Git",
+        "sky130 PDK",
+        "iCE40"
+      ]
+    }
+  ]
+}

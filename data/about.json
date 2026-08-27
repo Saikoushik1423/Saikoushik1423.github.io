@@ -1,0 +1,27 @@
+{
+  "sectionLabel": "01 · About",
+  "sectionTitle": "A little context",
+  "paragraphs": [
+    "ASIC and VLSI engineer with a Bachelor's in Electronics and Communication and a Master's in Computer Science in progress. I work across the whole flow — RTL coding, synthesis, timing analysis, and debug — with a verification background built on SystemVerilog and UVM.",
+    "At Tech Mahindra Cerium Systems I verified a DDR5 memory controller for Intel: building testbenches, running regressions, debugging failing paths in VCS and Verdi, and supporting JEDEC DDR5 compliance. Before that I worked graphics IP integration and SOC-level verification, and started out in test engineering on defence and aerospace programmes.",
+    "Currently on a VLSI design internship taking a CMOS inverter through the complete 130nm flow — schematic capture in Xschem, ngspice characterisation, then layout, DRC, LVS, parasitic extraction and GDSII. Most of what I build ends up on GitHub with the measurements committed next to the RTL."
+  ],
+  "facts": [
+    {
+      "label": "Based in",
+      "value": "Kansas City, MO"
+    },
+    {
+      "label": "Experience",
+      "value": "5 years"
+    },
+    {
+      "label": "Currently",
+      "value": "VLSI Design Intern, Quantum GenInc"
+    },
+    {
+      "label": "Education",
+      "value": "M.S. Computer Science, Avila University"
+    }
+  ]
+}

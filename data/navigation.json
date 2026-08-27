@@ -1,0 +1,11 @@
+{
+  "brand": { "name": "Sai Koushik Donthu", "monogram": "SK" },
+  "menuItems": [
+    { "text": "About",      "href": "#about" },
+    { "text": "Experience", "href": "#experience" },
+    { "text": "Work",       "href": "#projects" },
+    { "text": "Skills",     "href": "#skills" },
+    { "text": "Education",  "href": "#education" },
+    { "text": "Contact",    "href": "#contact" }
+  ]
+}

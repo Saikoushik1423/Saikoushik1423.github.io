@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="">
+  <meta name="author" content="">
+  <meta name="theme-color" content="#FAFAF8">
+  <title>Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/print.css" media="print" />
+    <script src="assets/js/enhance.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#board" id="nav-brand">
+        <span class="nav-monogram" id="nav-monogram" aria-hidden="true"></span>
+        <span class="nav-name" id="nav-name"></span>
+      </a>
+      <nav aria-label="Primary">
+        <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu">
+          <span class="nav-toggle-label">Menu</span>
+          <span class="nav-toggle-icon" aria-hidden="true"><i></i><i></i></span>
+        </button>
+        <ul class="nav-menu" id="nav-menu"></ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ============ BENTO BOARD (hero) ============ -->
+    <section class="board-wrap" id="board" aria-label="Overview">
+      <div class="board" id="board-grid">
+
+        <!-- Identity 2x2 -->
+        <article class="card tile-identity" id="tile-identity">
+          <div class="identity-top">
+            <span class="identity-avatar" id="identity-avatar"></span>
+            <span class="identity-pill" id="identity-pill" hidden>
+              <span class="pill-dot" aria-hidden="true"></span>
+              <span id="identity-pill-text"></span>
+            </span>
+          </div>
+          <p class="identity-eyebrow mono" id="identity-eyebrow"></p>
+          <h1 class="identity-name" id="identity-name"></h1>
+          <p class="identity-intro" id="identity-intro"></p>
+          <div class="identity-cta" id="identity-cta"></div>
+          <div class="identity-meta">
+            <span class="identity-location mono" id="identity-location"></span>
+            <div class="identity-social" id="identity-social"></div>
+          </div>
+        </article>
+
+        <!-- Stat tiles (built by JS) -->
+        <article class="card tile-stat" id="tile-stat-1" hidden></article>
+        <article class="card tile-stat" id="tile-stat-2" hidden></article>
+
+        <!-- Featured project 2x1 -->
+        <a class="card tile-feature" id="tile-feature" hidden>
+          <p class="tile-label mono"><span class="label-dot" aria-hidden="true"></span><span id="feature-label"></span></p>
+          <h3 class="feature-name" id="feature-name"></h3>
+          <p class="feature-desc" id="feature-desc"></p>
+          <div class="chip-row" id="feature-stack"></div>
+          <span class="tile-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+
+        <!-- Experience timeline 1x2 -->
+        <article class="card tile-timeline" id="tile-timeline" hidden>
+          <p class="tile-label mono" id="timeline-label"></p>
+          <ol class="timeline" id="timeline-list"></ol>
+          <a class="tile-more" href="#experience" id="timeline-more"></a>
+        </article>
+
+        <!-- Small project tiles -->
+        <a class="card tile-project" id="tile-project-b" hidden></a>
+        <a class="card tile-project" id="tile-project-c" hidden></a>
+
+        <!-- Third stat -->
+        <article class="card tile-stat" id="tile-stat-3" hidden></article>
+
+        <!-- Skills 2x1 -->
+        <article class="card tile-skills" id="tile-skills" hidden>
+          <p class="tile-label mono" id="skills-tile-label"></p>
+          <div class="chip-row" id="skills-tile-chips"></div>
+        </article>
+
+        <!-- Education 1x1 -->
+        <article class="card tile-education" id="tile-education" hidden>
+          <p class="tile-label mono" id="education-tile-label"></p>
+          <h3 class="edu-tile-degree" id="education-tile-degree"></h3>
+          <p class="edu-tile-school" id="education-tile-school"></p>
+          <p class="edu-tile-period mono" id="education-tile-period"></p>
+        </article>
+
+      </div>
+
+      <!-- Contact "now playing" bar — full-width below the grid -->
+      <article class="card tile-contact" id="tile-contact" hidden>
+        <div class="np-left">
+          <span class="np-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <div class="np-text">
+            <p class="np-status mono" id="np-status"></p>
+            <p class="np-name" id="np-name"></p>
+          </div>
+        </div>
+        <a class="btn btn-primary" id="np-cta" href="#contact"></a>
+      </article>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about" hidden>
+      <header class="section-head">
+        <p class="section-label mono" id="about-label"></p>
+        <h2 class="section-title" id="about-title"></h2>
+      </header>
+      <div class="about-grid">
+        <div class="card about-card">
+          <div class="about-paragraphs" id="about-paragraphs"></div>
+        </div>
+        <div class="card about-facts-card" id="about-facts-card" hidden>
+          <dl class="about-facts" id="about-facts"></dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience" hidden>
+      <header class="section-head">
+        <p class="section-label mono" id="experience-label"></p>
+        <h2 class="section-title" id="experience-title"></h2>
+      </header>
+      <div class="role-list" id="role-list"></div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects" hidden>
+      <header class="section-head">
+        <p class="section-label mono" id="projects-label"></p>
+        <h2 class="section-title" id="projects-title"></h2>
+      </header>
+      <div class="project-grid" id="project-grid"></div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills" hidden>
+      <header class="section-head">
+        <p class="section-label mono" id="skills-label"></p>
+        <h2 class="section-title" id="skills-title"></h2>
+      </header>
+      <div class="card skills-ledger" id="skills-ledger"></div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education" hidden>
+      <header class="section-head">
+        <p class="section-label mono" id="education-label"></p>
+        <h2 class="section-title" id="education-title"></h2>
+      </header>
+      <div class="education-grid" id="education-grid"></div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact" hidden>
+      <div class="card contact-card">
+        <p class="section-label mono" id="contact-label"></p>
+        <h2 class="contact-title" id="contact-title"></h2>
+        <p class="contact-subtitle" id="contact-subtitle"></p>
+        <div class="contact-actions" id="contact-actions"></div>
+        <div class="contact-meta mono" id="contact-meta"></div>
+        <div class="contact-social" id="contact-social"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="footer" hidden>
+    <div class="footer-inner">
+      <p class="footer-text" id="footer-text"></p>
+      <nav class="footer-links" id="footer-links" aria-label="Footer"></nav>
+      <p class="footer-copy mono" id="footer-copyright"></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

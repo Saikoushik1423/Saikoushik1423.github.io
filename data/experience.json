@@ -1,0 +1,101 @@
+{
+  "sectionLabel": "02 · Experience",
+  "sectionTitle": "Where I've worked",
+  "tileLabel": "Experience",
+  "tileMoreText": "View all 4 roles",
+  "roles": [
+    {
+      "position": "VLSI Design Intern",
+      "company": "Quantum GenInc",
+      "period": "Apr 2026 - Present",
+      "current": true,
+      "summary": "Industry-oriented training project taking a CMOS inverter through the complete IC design flow on a 130nm PDK — schematic capture to GDSII.",
+      "highlights": [
+        "Designing transistor-level CMOS inverter schematics in Xschem and validating functionality through ngspice DC and transient simulation",
+        "Characterising the circuit across Voltage Transfer Characteristics, propagation delay, rise/fall time, switching threshold and fan-out effects",
+        "Optimising PMOS/NMOS transistor sizing to study driving strength, noise margins and power-delay trade-offs",
+        "Working through physical design — layout generation, DRC, LVS, parasitic extraction, post-layout simulation and GDSII generation",
+        "Running an entirely Linux-based open-source EDA stack: Xschem, ngspice, Magic VLSI and KLayout, following industry-standard IC design and verification workflows"
+      ],
+      "stack": [
+        "Xschem",
+        "ngspice",
+        "Magic VLSI",
+        "KLayout",
+        "130nm PDK",
+        "Linux"
+      ]
+    },
+    {
+      "position": "Design & Verification Engineer",
+      "company": "Tech Mahindra Cerium Systems",
+      "location": "Client: Intel · Bengaluru",
+      "period": "2022 - 2023",
+      "current": false,
+      "summary": "Verified a DDR5 memory controller end to end using SystemVerilog and UVM.",
+      "highlights": [
+        "Verified DDR5 memory controller functionality with SystemVerilog and UVM to establish functional correctness and timing compliance",
+        "Developed and maintained testbenches covering functional and timing validation scenarios",
+        "Executed simulation regressions, isolated failing test paths, debugged and modified tests, then re-ran to resolve functional and protocol-level issues",
+        "Analysed waveforms and logs in Synopsys VCS and Verdi to find and fix design issues",
+        "Worked with design and validation teams to support JEDEC DDR5 compliance and hit performance targets",
+        "Improved verification coverage and streamlined the regression workflow"
+      ],
+      "stack": [
+        "SystemVerilog",
+        "UVM",
+        "DDR5",
+        "Synopsys VCS",
+        "Verdi",
+        "JEDEC"
+      ],
+      "logo": "assets/img/logos/tech-mahindra.svg",
+      "logoAlt": "Tech Mahindra logo"
+    },
+    {
+      "position": "Catalog Associate",
+      "company": "Amazon",
+      "period": "May 2021 - Sep 2022",
+      "current": false,
+      "summary": "Graphics deployment — graphics IP integration and SOC-level verification.",
+      "highlights": [
+        "Debugged regression failures across GFX functional and harvesting features",
+        "Owned and handled regression runs",
+        "Integrated graphics IP into the SOC and verified at SOC level, working with designers to resolve issues found during integration — connection issues, synchronisers and address-map issues",
+        "Brought up sanity for GFX IP functional cases at SOC, verifying harvesting and functional features"
+      ],
+      "stack": [
+        "SOC verification",
+        "Graphics IP",
+        "Regressions",
+        "Debug"
+      ],
+      "logo": "assets/img/logos/amazon.svg",
+      "logoAlt": "Amazon logo"
+    },
+    {
+      "position": "Testing Engineer",
+      "company": "Sasmos HET Technologies",
+      "location": "Bengaluru",
+      "period": "Jul 2019 - May 2021",
+      "current": false,
+      "summary": "Production test engineering across defence and aerospace programmes.",
+      "highlights": [
+        "Managed test systems and resources against quality objectives and project timelines while optimising cost",
+        "Designed and implemented new production test equipment with the test team for products in development",
+        "Created and approved technical specifications for cost-effective, robust and manufacturable implementations",
+        "Planned, designed and ran manual and functional testing across multiple projects, reporting defects back to manufacturing engineers",
+        "Validated test equipment quarterly for reliability and accuracy, and coordinated sub-contractors on production testing and local support training",
+        "Worked on defence and aerospace programmes including G280, Pilatus, P-8, Apache and Chinook"
+      ],
+      "stack": [
+        "Test engineering",
+        "Hardware validation",
+        "Aerospace",
+        "Defence"
+      ],
+      "logo": "assets/img/logos/sasmos.webp",
+      "logoAlt": "SASMOS logo"
+    }
+  ]
+}
