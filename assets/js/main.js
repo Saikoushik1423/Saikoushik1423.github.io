@@ -286,7 +286,8 @@
   function renderBoardContact(data) {
     const tile = $('tile-contact');
     if (!data || (!data.email && !data.barText)) { hide(tile); return; }
-    text('np-status', data.availability || 'Available');
+    if (data.availability) text('np-status', data.availability);
+    else hide($('np-status'));
     text('np-name', data.barText || data.email || '');
     const cta = $('np-cta');
     if (cta) {

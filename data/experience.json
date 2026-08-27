@@ -9,7 +9,7 @@
       "company": "Quantum GenInc",
       "period": "Apr 2026 - Present",
       "current": true,
-      "summary": "Industry-oriented training project taking a CMOS inverter through the complete IC design flow on a 130nm PDK — schematic capture to GDSII.",
+      "summary": "Industry-oriented training across the 130nm CMOS IC design flow, progressing from schematic capture toward physical verification and GDSII generation.",
       "highlights": [
         "Designing transistor-level CMOS inverter schematics in Xschem and validating functionality through ngspice DC and transient simulation",
         "Characterising the circuit across Voltage Transfer Characteristics, propagation delay, rise/fall time, switching threshold and fan-out effects",
@@ -53,7 +53,7 @@
       "logoAlt": "Tech Mahindra logo"
     },
     {
-      "position": "Catalog Associate",
+      "position": "Catalog Associate — Graphics Deployment",
       "company": "Amazon",
       "period": "May 2021 - Sep 2022",
       "current": false,

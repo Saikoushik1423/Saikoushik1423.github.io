@@ -2,9 +2,9 @@
   "eyebrow": "ASIC/VLSI Design & Verification Engineer",
   "title": "ASIC/VLSI Design & Verification Engineer",
   "name": "Sai Koushik Donthu",
-  "intro": "Design and verification engineer working the full stack of a chip — SystemVerilog and UVM testbenches, DDR and AMBA protocol verification, formal proofs, and custom CMOS flows from schematic to GDSII.",
-  "location": "Kansas City, MO",
-  "availability": "Open to new work",
+  "intro": "Design and verification engineer working across the chip-development flow — SystemVerilog and UVM testbenches, DDR and AMBA protocol verification, formal proofs, and CMOS design from schematic through layout verification.",
+  "location": "",
+  "availability": "",
   "avatarUrl": "assets/img/sai-koushik.webp",
   "avatarAlt": "Portrait of Sai Koushik Donthu",
   "cta": {
@@ -19,13 +19,13 @@
   },
   "stats": [
     {
-      "value": "5",
-      "label": "Years in silicon",
+      "value": "4",
+      "label": "Engineering roles",
       "accent": true
     },
     {
       "value": "10",
-      "label": "RTL projects"
+      "label": "Hardware projects"
     },
     {
       "value": "DDR5",
